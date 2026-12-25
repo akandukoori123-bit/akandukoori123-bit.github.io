@@ -9,11 +9,11 @@ magnet program at Poolesville High School.
 
 With the Algoverse AI Research Program, I'm first author of **PathoReason**, a
 study testing whether pathology vision-language models' cited evidence actually
-drives their diagnoses. The paper was accepted as a poster at the 11th
-International Workshop on Health Intelligence (W3PHIAI-27) at AAAI-27. In the
-program I also designed an agentic evaluation protocol for testing whether
-clinical LLM agents retrieve missing patient information before recommending
-medications.
+drives their diagnoses. The paper was accepted as a poster at two AAAI-27
+workshops: the 11th International Workshop on Health Intelligence (W3PHIAI-27)
+and the First Workshop on Medical World Models (MedWM). In the program I also
+designed an agentic evaluation protocol for testing whether clinical LLM agents
+retrieve missing patient information before recommending medications.
 
 I built **AUMP**, a research early-warning model that predicts relative
 bradycardia, a sustained fall of at least 20% below a patient's own heart-rate
