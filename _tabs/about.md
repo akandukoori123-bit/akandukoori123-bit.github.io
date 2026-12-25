@@ -7,17 +7,17 @@ order: 1
 I'm Aditya Kandukoori, a student in the Science, Math and Computer Science
 magnet program at Poolesville High School.
 
-With the Algoverse AI Research Program, I co-authored **PathoReason**, a study
-testing whether pathology vision-language models' cited evidence actually drives
-their diagnoses. The paper is submitted to three AAAI-27 workshops: the 5th
-Deployable AI Workshop (DAI 2027), the First Workshop on Medical World Models
-(MedWM 2027), and the 11th International Workshop on Health Intelligence
-(W3PHIAI-27). In the program I also designed an agentic evaluation protocol for
-testing whether clinical LLM agents retrieve missing patient information before
-recommending medications.
+With the Algoverse AI Research Program, I'm first author of **PathoReason**, a
+study testing whether pathology vision-language models' cited evidence actually
+drives their diagnoses. The paper was accepted as a poster at the 11th
+International Workshop on Health Intelligence (W3PHIAI-27) at AAAI-27. In the
+program I also designed an agentic evaluation protocol for testing whether
+clinical LLM agents retrieve missing patient information before recommending
+medications.
 
-I built **AUMP**, a machine learning early-warning system that predicts crashing
-bradycardia before standard monitors catch it. I'm also a co-founder of
+I built **AUMP**, a research early-warning model that predicts relative
+bradycardia, a sustained fall of at least 20% below a patient's own heart-rate
+baseline, from ICU heart rate alone. I'm also a co-founder of
 [**BUMP Labs**](https://bump-labs.com), a patent-pending wearable closed-loop
 cardiac response device that integrates AUMP's prediction layer.
 
