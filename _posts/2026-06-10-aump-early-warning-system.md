@@ -24,13 +24,17 @@ researcher:
 The work is written up in an unpublished draft and is still in progress. Where
 it stands:
 
-- On minute-level data, a one-channel LSTM beats a six-feature logistic
-  regression in AUPRC at every horizon from 5 to 60 minutes. That still holds
-  after I standardised and retuned the regression, though the margin is smaller
-  than my first analysis showed.
+- On minute-level data, a one-channel LSTM has higher AUPRC than a six-feature
+  logistic regression from 5 to 60 minutes ahead. That still holds after I
+  refit the regression, but the lead is less than half the size my first
+  analysis showed, and at 60 minutes it is borderline.
 - A first analysis also showed the LSTM raising far fewer false alarms than
-  logistic regression. When I refit the regression, that advantage disappeared:
-  the gap had come from how the baseline was trained.
+  logistic regression in a replay of stored recordings. When I refit the
+  regression, that advantage disappeared: the gap had come from how the
+  baseline was trained.
+- When I audited the event definition, I found that only about a third of
+  these events ever go below 60 beats per minute. AUMP predicts relative drops
+  in heart rate, not necessarily slow heart rates.
 - Along the way I also found and fixed three measurement defects that had
   produced confident wrong results.
 
